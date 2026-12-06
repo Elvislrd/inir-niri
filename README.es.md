@@ -4,7 +4,7 @@
 
 Mi setup de **[inir](https://github.com/snowarch/iNiR)** + **niri** en CachyOS: widgets de música, letras en vivo en el escritorio y mis ajustes del shell.
 
-![Barra con visualizador](docs/screenshots/bar-visualizador.png)
+![Barra con visualizador](docs/screenshots/bar-visualizador.png?v=2)
 
 ## ¿Recién llegas? Lee esto primero
 
@@ -74,7 +74,7 @@ inir logs        # muestra por qué no arrancó el shell
 
 ## Qué obtienes
 
-![Escritorio completo](docs/screenshots/escritorio-completo.png)
+![Escritorio completo](docs/screenshots/escritorio-completo.png?v=2)
 
 Todo esto en **niri + inir**:
 
@@ -88,7 +88,7 @@ Todo esto en **niri + inir**:
 
 Para editar estas configs sin pelear con QML, yo uso **OpenCode** con **DeepSeek**:
 
-![OpenCode con DeepSeek](docs/screenshots/opencode-deepseek.png)
+![OpenCode con DeepSeek](docs/screenshots/opencode-deepseek.png?v=2)
 
 - Instalas OpenCode, eliges DeepSeek como modelo.
 - Le pides en lenguaje normal: *“cambia la barra de música para que abra con clic”*.
@@ -109,12 +109,12 @@ Incluye las caras Iris (`IrisLyricsFace`, `IrisNowPlayingFace`) y los componente
 
 | Captura | Archivo | Qué es |
 |---|---|---|
-| ![panel](docs/screenshots/panel-control.png) | `popups/controlPanel/ControlPanelContent.qml` | Panel de control: clima, calendario, media, mascota |
-| ![orbit](docs/screenshots/reproductor-orbit.png) | `popups/mediaControls/components/MediaOrbitPlayer.qml` | Reproductor en órbita con carátulas alrededor |
-| ![música](docs/screenshots/popup-musica-elvis.png) | `popups/mediaControls/components/MediaDashboardPlayer.qml` | Reproductor completo: carátula, info del sistema, cola |
-| ![calendario](docs/screenshots/calendario-clima.png) | `popups/bar/ClockWidgetTooltip.qml` | Calendario + clima grande con fase lunar |
-| ![recursos](docs/screenshots/recursos-cpu-gpu.png) | `popups/bar/ResourcesPopup.qml` | CPU, GPU, RAM, disco y batería con medidores |
-| ![editor](docs/screenshots/editor-escritorio.png) | `config/inir/widgets/` | Editor de escritorio: arrastra widgets, apariencia y presets |
+| ![panel](docs/screenshots/panel-control.png?v=2) | `popups/controlPanel/ControlPanelContent.qml` | Panel de control: clima, calendario, media, mascota |
+| ![orbit](docs/screenshots/reproductor-orbit.png?v=2) | `popups/mediaControls/components/MediaOrbitPlayer.qml` | Reproductor en órbita con carátulas alrededor |
+| ![música](docs/screenshots/popup-musica-elvis.png?v=2) | `popups/mediaControls/components/MediaDashboardPlayer.qml` | Reproductor completo: carátula, info del sistema, cola |
+| ![calendario](docs/screenshots/calendario-clima.png?v=2) | `popups/bar/ClockWidgetTooltip.qml` | Calendario + clima grande con fase lunar |
+| ![recursos](docs/screenshots/recursos-cpu-gpu.png?v=2) | `popups/bar/ResourcesPopup.qml` | CPU, GPU, RAM, disco y batería con medidores |
+| ![editor](docs/screenshots/editor-escritorio.png?v=2) | `config/inir/widgets/` | Editor de escritorio: arrastra widgets, apariencia y presets |
 
 ### Configuración
 | Carpeta | Qué es |

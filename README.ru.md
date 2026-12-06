@@ -4,7 +4,7 @@
 
 Мой сетап **[inir](https://github.com/snowarch/iNiR)** + **niri** на CachyOS: музыкальные виджеты, живые тексты песен на рабочем столе и мои настройки шелла.
 
-![Панель с визуализатором](docs/screenshots/bar-visualizador.png)
+![Панель с визуализатором](docs/screenshots/bar-visualizador.png?v=2)
 
 ## Впервые здесь? Сначала прочитайте это
 
@@ -72,7 +72,7 @@ inir logs        # показывает, почему не запустился 
 
 ## Что вы получите
 
-![Полный рабочий стол](docs/screenshots/escritorio-completo.png)
+![Полный рабочий стол](docs/screenshots/escritorio-completo.png?v=2)
 
 Всё это работает на **niri + inir**:
 
@@ -86,7 +86,7 @@ inir logs        # показывает, почему не запустился 
 
 Чтобы править эти конфиги без борьбы с QML, я использую **OpenCode** с **DeepSeek**:
 
-![OpenCode с DeepSeek](docs/screenshots/opencode-deepseek.png)
+![OpenCode с DeepSeek](docs/screenshots/opencode-deepseek.png?v=2)
 
 - Ставите OpenCode, выбираете модель DeepSeek.
 - Пишете обычными словами: *«сделай, чтобы музыкальный попап открывался по клику»*.
@@ -107,12 +107,12 @@ inir logs        # показывает, почему не запустился 
 
 | Скриншот | Файл | Что это |
 |---|---|---|
-| ![панель](docs/screenshots/panel-control.png) | `popups/controlPanel/ControlPanelContent.qml` | Панель управления: погода, календарь, медиа, маскот |
-| ![орбита](docs/screenshots/reproductor-orbit.png) | `popups/mediaControls/components/MediaOrbitPlayer.qml` | Плеер-орбита с обложками вокруг трека |
-| ![музыка](docs/screenshots/popup-musica-elvis.png) | `popups/mediaControls/components/MediaDashboardPlayer.qml` | Полный плеер: обложка, системная информация, очередь |
-| ![календарь](docs/screenshots/calendario-clima.png) | `popups/bar/ClockWidgetTooltip.qml` | Календарь + большая погода с фазой луны |
-| ![ресурсы](docs/screenshots/recursos-cpu-gpu.png) | `popups/bar/ResourcesPopup.qml` | CPU, GPU, RAM, диск и батарея со шкалами |
-| ![редактор](docs/screenshots/editor-escritorio.png) | `config/inir/widgets/` | Редактор рабочего стола: виджеты, оформление и пресеты |
+| ![панель](docs/screenshots/panel-control.png?v=2) | `popups/controlPanel/ControlPanelContent.qml` | Панель управления: погода, календарь, медиа, маскот |
+| ![орбита](docs/screenshots/reproductor-orbit.png?v=2) | `popups/mediaControls/components/MediaOrbitPlayer.qml` | Плеер-орбита с обложками вокруг трека |
+| ![музыка](docs/screenshots/popup-musica-elvis.png?v=2) | `popups/mediaControls/components/MediaDashboardPlayer.qml` | Полный плеер: обложка, системная информация, очередь |
+| ![календарь](docs/screenshots/calendario-clima.png?v=2) | `popups/bar/ClockWidgetTooltip.qml` | Календарь + большая погода с фазой луны |
+| ![ресурсы](docs/screenshots/recursos-cpu-gpu.png?v=2) | `popups/bar/ResourcesPopup.qml` | CPU, GPU, RAM, диск и батарея со шкалами |
+| ![редактор](docs/screenshots/editor-escritorio.png?v=2) | `config/inir/widgets/` | Редактор рабочего стола: виджеты, оформление и пресеты |
 
 ### Конфиг
 | Папка | Что это |

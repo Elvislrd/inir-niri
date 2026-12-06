@@ -4,7 +4,7 @@
 
 My **[inir](https://github.com/snowarch/iNiR)** + **niri** setup on CachyOS: music widgets, live lyrics on the desktop and my shell tweaks.
 
-![Bar with visualizer](docs/screenshots/bar-visualizador.png)
+![Bar with visualizer](docs/screenshots/bar-visualizador.png?v=2)
 
 ## New here? Read this first
 
@@ -73,7 +73,7 @@ inir logs        # shows why the shell didn't start
 
 ## What you get
 
-![Full desktop](docs/screenshots/escritorio-completo.png)
+![Full desktop](docs/screenshots/escritorio-completo.png?v=2)
 
 All of this running on **niri + inir**:
 
@@ -87,7 +87,7 @@ All of this running on **niri + inir**:
 
 To edit these configs without fighting QML, I use **OpenCode** with **DeepSeek**:
 
-![OpenCode with DeepSeek](docs/screenshots/opencode-deepseek.png)
+![OpenCode with DeepSeek](docs/screenshots/opencode-deepseek.png?v=2)
 
 - Install OpenCode, pick DeepSeek as the model.
 - Ask in plain language: *"make the music bar open on click"*.
@@ -108,12 +108,12 @@ Includes the Iris faces (`IrisLyricsFace`, `IrisNowPlayingFace`) and the cava co
 
 | Screenshot | File | What it is |
 |---|---|---|
-| ![panel](docs/screenshots/panel-control.png) | `popups/controlPanel/ControlPanelContent.qml` | Control panel: weather, calendar, media, mascot |
-| ![orbit](docs/screenshots/reproductor-orbit.png) | `popups/mediaControls/components/MediaOrbitPlayer.qml` | Orbit player with covers around the current track |
-| ![music](docs/screenshots/popup-musica-elvis.png) | `popups/mediaControls/components/MediaDashboardPlayer.qml` | Full player: cover, system info, queue |
-| ![calendar](docs/screenshots/calendario-clima.png) | `popups/bar/ClockWidgetTooltip.qml` | Calendar + big weather with moon phase |
-| ![resources](docs/screenshots/recursos-cpu-gpu.png) | `popups/bar/ResourcesPopup.qml` | CPU, GPU, RAM, disk and battery gauges |
-| ![editor](docs/screenshots/editor-escritorio.png) | `config/inir/widgets/` | Desktop editor: drag widgets, appearance and presets |
+| ![panel](docs/screenshots/panel-control.png?v=2) | `popups/controlPanel/ControlPanelContent.qml` | Control panel: weather, calendar, media, mascot |
+| ![orbit](docs/screenshots/reproductor-orbit.png?v=2) | `popups/mediaControls/components/MediaOrbitPlayer.qml` | Orbit player with covers around the current track |
+| ![music](docs/screenshots/popup-musica-elvis.png?v=2) | `popups/mediaControls/components/MediaDashboardPlayer.qml` | Full player: cover, system info, queue |
+| ![calendar](docs/screenshots/calendario-clima.png?v=2) | `popups/bar/ClockWidgetTooltip.qml` | Calendar + big weather with moon phase |
+| ![resources](docs/screenshots/recursos-cpu-gpu.png?v=2) | `popups/bar/ResourcesPopup.qml` | CPU, GPU, RAM, disk and battery gauges |
+| ![editor](docs/screenshots/editor-escritorio.png?v=2) | `config/inir/widgets/` | Desktop editor: drag widgets, appearance and presets |
 
 ### Config
 | Folder | What it is |
