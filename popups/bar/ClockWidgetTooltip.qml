@@ -28,6 +28,7 @@ import QtQuick.Effects
  */
 StyledPopup {
     id: root
+    liquidGlass: true
 
     // ── Mantener el popup abierto mientras el mouse está encima (para poder hacer clic) ──
     property bool grace: false

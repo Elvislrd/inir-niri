@@ -37,6 +37,9 @@ Item {
     property real consoleOpacity: 0.0
     property real webIntensity: 0.85
     property bool cornerBrackets: false
+    // Opt-in: Liquid lens behind the dashboard card.
+    property bool liquidGlass: false
+    readonly property bool _liquidActive: root.liquidGlass && Appearance.liquidEverywhere
     readonly property bool panelActive: root.visible && (root.QsWindow?.window?.visible ?? false)
     signal eqRequested()
 
@@ -547,16 +550,28 @@ Item {
     // ═══════════════════════════ CARD ═══════════════════════════
     StyledRectangularShadow {
         target: card
-        visible: Appearance.angelEverywhere || (!Appearance.inirEverywhere && !Appearance.auroraEverywhere)
+        visible: (Appearance.angelEverywhere || (!Appearance.inirEverywhere && !Appearance.auroraEverywhere)) && !root._liquidActive
+    }
+
+    GlassBackground {
+        id: cardGlass
+        anchors.fill: card
+        visible: root._liquidActive
+        forceBackdrop: true
+        followWindow: true
+        fallbackColor: root.colSurface
+        overlayColor: root.colSurface
+        auroraTransparency: Appearance.aurora.popupTransparentize
+        radius: card.radius
     }
 
     Rectangle {
         id: card
         anchors.centerIn: parent
-        width: parent.width - Appearance.sizes.elevationMargin
-        height: parent.height - Appearance.sizes.elevationMargin
+        width: parent.width - (root._liquidActive ? 0 : Appearance.sizes.elevationMargin)
+        height: parent.height - (root._liquidActive ? 0 : Appearance.sizes.elevationMargin)
         radius: root.radius
-        color: ColorUtils.applyAlpha(root.colSurface, root.consoleOpacity)
+        color: root._liquidActive ? "transparent" : ColorUtils.applyAlpha(root.colSurface, root.consoleOpacity)
         border.width: 0
         border.color: ColorUtils.applyAlpha(root.colPrimary, 0.30 + root._flash * 0.5)
         clip: true

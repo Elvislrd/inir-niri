@@ -33,6 +33,7 @@ Item {
         ? Math.min(408, (root.popupScreen?.height ?? 1080) - 100)
         : Appearance.sizes.mediaControlsHeight
     property real popupRounding: Appearance.rounding.normal
+    property bool liquidGlass: false
 
     // Live audio for the dashboard ring/waveform. Subscribes to the shared
     // CavaService only while the dashboard style is active and something is
@@ -156,6 +157,7 @@ Item {
                         id: dashboardCardComponent
                         MediaDashboardPlayer {
                             player: modelData
+                            liquidGlass: root.liquidGlass
                             visualizerPoints: root.visualizerPoints
                             normalizationCeiling: root.normalizationCeiling
                             outputName: root.outputName

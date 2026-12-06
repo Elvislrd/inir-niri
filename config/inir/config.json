@@ -160,7 +160,7 @@
             "accentColor": "#ffb3b0",
             "harmony": "accent",
             "swapAccents": false,
-            "type": "scheme-vibrant"
+            "type": "auto"
         },
         "recentThemes": [
             "custom"
@@ -484,11 +484,11 @@
             "type": "random"
         },
         "videoPause": "covered",
-        "wallpaperPath": "/home/USERNAME/Imágenes/Wallpapers/porpure girl.mkv",
+        "wallpaperPath": "/home/USERNAME/Imágenes/Wallpapers/live-wallpaper.mp4",
         "wallpapersByMonitor": [
             {
                 "monitor": "eDP-1",
-                "path": "/home/USERNAME/Imágenes/Wallpapers/porpure girl.mkv",
+                "path": "/home/USERNAME/Imágenes/Wallpapers/live-wallpaper.mp4",
                 "workspaceFirst": 1,
                 "workspaceLast": 2
             }
@@ -1370,6 +1370,7 @@
                 {
                     "family": "ii",
                     "widgets": {
+                        "custom.afterglyph": false,
                         "custom.inircam-widget": false,
                         "custom.lyrics-pro": false,
                         "custom.snow-live": false
@@ -1731,6 +1732,11 @@
                                     "sizeClass": "medium",
                                     "x": 896,
                                     "y": 385
+                                },
+                                "custom.afterglyph": {
+                                    "placementStrategy": "free",
+                                    "x": 614,
+                                    "y": 352
                                 },
                                 "custom.example-widget": {
                                     "placementStrategy": "free",

@@ -19,6 +19,7 @@ import QtQuick.Layouts
 StyledPopup {
     id: root
     sticky: true
+    liquidGlass: true
 
     property QtObject resourceMonitor: ResourceUsageMonitor { active: root.active }
 

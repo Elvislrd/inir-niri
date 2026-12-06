@@ -60,7 +60,7 @@ layer-rule {
 layer-rule {
     match namespace="quickshell:popup"
     background-effect {
-        blur true
+        blur false
         xray false
         noise 0.02
         saturation 1.0

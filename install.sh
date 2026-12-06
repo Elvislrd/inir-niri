@@ -77,6 +77,10 @@ for f in "$SRC"/popups/bar/*.qml; do
   [ -e "$f" ] || continue
   put "$f" "$MOD/ii/bar/$(basename "$f")"
 done
+for f in "$SRC"/popups/bar/weather/*.qml; do
+  [ -e "$f" ] || continue
+  put "$f" "$MOD/ii/bar/weather/$(basename "$f")"
+done
 for f in "$SRC"/popups/mediaControls/*.qml; do
   [ -e "$f" ] || continue
   put "$f" "$MOD/shared/mediaControls/$(basename "$f")"
