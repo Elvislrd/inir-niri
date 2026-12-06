@@ -14,3 +14,6 @@ config.json.unreadable
 version
 version.json
 yt-cookies.txt
+
+# perfiles generados por el shell
+backup-before-apply.json

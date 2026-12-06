@@ -55,10 +55,10 @@ binds {
     Ctrl+Shift+S { spawn "inir" "region" "menu"; }
 
     // Wallpaper picker, settings, cheatsheet, panel family switch.
-    // selector de driftwm (wallpick) adaptado a niri
-    Super+W { spawn "wallpick-niri"; }
-    // mismo fondo: siguiente del filtro actual (imagen/vídeo/favoritos/todos)
-    Super+0 { spawn "wallpick-niri" "--next"; }
+    // selector nativo de iNiR (Super+W)
+    Super+W { spawn "inir" "wallpaperSelector" "toggle"; }
+    // siguiente fondo de la carpeta actual (nativo de iNiR)
+    Super+0 { spawn "inir" "wallpaperSelector" "next"; }
     // selector nativo de iNiR
     Super+Shift+W { spawn "inir" "wallpaperSelector" "toggle"; }
     Mod+Comma { spawn "inir" "settings"; }

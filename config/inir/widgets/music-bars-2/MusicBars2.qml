@@ -79,8 +79,12 @@ AbstractBackgroundWidget {
         || root.paletteMode === "primary"
     readonly property var spectrumPalette: {
         // iRiS draws its widgets from one solved palette; Cava's colours are Material's.
-        if (root.paletteMode === "accent" || (root.widgetIris && root.paletteMode === "cava"))
-            return [root.widgetAccentVisible, root.widgetAccent2Visible, root.widgetAccent3Visible]
+        // One tone for every bar: the scheme's other hues painted the spectrum
+        // white-to-red instead of the wallpaper's colour.
+        if (root.paletteMode === "accent" || (root.widgetIris && root.paletteMode === "cava")) {
+            const tone = root.widgetAccentVisible
+            return [tone, tone, tone]
+        }
         if (root.paletteMode === "primary")
             return [root.widgetAccent]
         if (root.paletteMode === "album") {

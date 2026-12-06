@@ -109,10 +109,19 @@ AbstractBackgroundWidget {
         : Appearance.animation.elementMove.bezierCurve
 
     // ── Theme-adaptive colours ────────────────────────────────
-    readonly property color inkColor: root.colText
-    readonly property color activeInk: root.cfgAccent ? Appearance.colors.colPrimary : root.colText
-    readonly property color haloColor: ColorUtils.relativeLuminance(root.inkColor) > 0.5
-        ? Qt.rgba(0, 0, 0, 0.55) : Qt.rgba(1, 1, 1, 0.65)
+    // Vibrant paints every line with the theme's hue: the one being sung at full
+    // brightness and the rest a darker tone of the same hue, so the sung part is
+    // obvious instead of "todo pintado igual".
+    readonly property bool vibrantTheme: (Config.options?.appearance?.palette?.type ?? "auto") === "scheme-vibrant"
+    readonly property color accentInk: CavaTheme.spectrumTone
+    readonly property color dimAccentInk: {
+        const c = Appearance.colors.colPrimary
+        return Qt.hsla(c.hslHue, Math.max(0.55, c.hslSaturation * 0.9),
+            Math.max(0.3, Math.min(0.5, c.hslLightness - 0.14)), 1)
+    }
+    readonly property color inkColor: "#B9B6C2"
+    readonly property color activeInk: (root.cfgAccent || root.vibrantTheme) ? root.accentInk : root.inkColor
+    readonly property color haloColor: Qt.hsla(root.accentInk.hslHue, 0.8, 0.08, 0.65)
     readonly property int textAlign: root.cfgAlign === "left" ? Text.AlignLeft
         : root.cfgAlign === "right" ? Text.AlignRight : Text.AlignHCenter
 
@@ -198,7 +207,7 @@ AbstractBackgroundWidget {
     // ── Karaoke fill ──────────────────────────────────────────
     readonly property color karaokeBaseColor: {
         const c = root.inkColor
-        return Qt.rgba(c.r, c.g, c.b, 0.38)
+        return Qt.rgba(c.r, c.g, c.b, 0.65)
     }
     function escHtml(s): string {
         return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -347,13 +356,15 @@ AbstractBackgroundWidget {
                     implicitHeight: lyricText.implicitHeight
 
                     // Neon glow around the active line
-                    layer.enabled: lyricLine.isActive && root.cfgGlow > 0.01
+                    layer.enabled: false
                     layer.effect: MultiEffect {
                         shadowEnabled: true
                         shadowColor: root.activeInk
-                        shadowOpacity: Math.min(1, root.cfgGlow * 1.3)
-                        shadowBlur: 0.35 + root.cfgGlow * 0.55
-                        blurMax: Math.max(10, Math.round(22 * root.scaleFactor))
+                        // A tight halo: the wide blur read as a blurry line
+                        // instead of a glowing one.
+                        shadowOpacity: Math.min(1, root.cfgGlow * 0.9)
+                        shadowBlur: 0.08 + root.cfgGlow * 0.16
+                        blurMax: Math.max(6, Math.round(10 * root.scaleFactor))
                         shadowHorizontalOffset: 0
                         shadowVerticalOffset: 0
                         autoPaddingEnabled: true
@@ -379,7 +390,7 @@ AbstractBackgroundWidget {
                         color: lyricLine.isActive
                             ? (lyricLine.karaokeActive ? root.karaokeBaseColor : root.activeInk)
                             : root.inkColor
-                        style: root.cfgShadow ? Text.Outline : Text.Normal
+                        style: Text.Normal
                         styleColor: root.cfgShadow ? root.haloColor : "transparent"
                     }
 

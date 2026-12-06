@@ -1,0 +1,27 @@
+{
+    "name": "Plumas Vivas",
+    "icon": "flutter_dash",
+    "version": "1.0",
+    "author": "",
+    "description": "Plumas blancas que flotan y giran por todo el escritorio, con viento en rafagas y polvo de luz, tintadas con el tema",
+    "category": "custom",
+    "main": "FeatherLive.qml",
+    "defaultConfig": {
+        "placementStrategy": "free",
+        "widgetScale": 100,
+        "widgetOpacity": 100,
+        "colorMode": "auto",
+        "dim": 0,
+        "x": 0,
+        "y": 0,
+        "drops": 26,
+        "speed": 100,
+        "dropOpacity": 85,
+        "dropLength": 100,
+        "wind": 30,
+        "tumble": 60,
+        "dust": true
+    },
+    "resizableAxes": { "width": "contentWidth", "height": "contentHeight" },
+    "defaultSize": { "width": 1920, "height": 1080 }
+}

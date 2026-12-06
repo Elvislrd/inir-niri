@@ -1,0 +1,27 @@
+{
+    "name": "Nieve Viva",
+    "icon": "ac_unit",
+    "version": "1.0",
+    "author": "",
+    "description": "Nieve navideña animada sobre todo el escritorio: copos suaves, cristales que giran y viento en ráfagas, tintados con el tema",
+    "category": "custom",
+    "main": "SnowLive.qml",
+    "defaultConfig": {
+        "placementStrategy": "free",
+        "widgetScale": 100,
+        "widgetOpacity": 100,
+        "colorMode": "auto",
+        "dim": 0,
+        "x": 0,
+        "y": 0,
+        "drops": 130,
+        "speed": 100,
+        "dropOpacity": 85,
+        "dropLength": 100,
+        "always": true,
+        "wind": 35,
+        "crystals": true
+    },
+    "resizableAxes": { "width": "contentWidth", "height": "contentHeight" },
+    "defaultSize": { "width": 1920, "height": 1080 }
+}

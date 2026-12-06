@@ -1,0 +1,26 @@
+{
+    "name": "Sakura Viva",
+    "icon": "local_florist",
+    "version": "1.0",
+    "author": "",
+    "description": "Pétalos de cerezo cayendo y girando con el viento, en tres capas de profundidad, tintados con el tema",
+    "category": "custom",
+    "main": "SakuraLive.qml",
+    "defaultConfig": {
+        "placementStrategy": "free",
+        "widgetScale": 100,
+        "widgetOpacity": 100,
+        "colorMode": "auto",
+        "dim": 0,
+        "x": 0,
+        "y": 0,
+        "drops": 45,
+        "speed": 100,
+        "dropOpacity": 85,
+        "dropLength": 100,
+        "wind": 40,
+        "tumble": 60
+    },
+    "resizableAxes": { "width": "contentWidth", "height": "contentHeight" },
+    "defaultSize": { "width": 1920, "height": 1080 }
+}

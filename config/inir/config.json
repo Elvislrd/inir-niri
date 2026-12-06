@@ -85,71 +85,85 @@
         "colorInvert": false,
         "customTheme": {
             "darkmode": true,
-            "m3background": "#140D0A",
-            "m3error": "#FF1744",
-            "m3errorContainer": "#6B0018",
-            "m3inverseOnSurface": "#5F5250",
-            "m3inversePrimary": "#B3001F",
-            "m3inverseSurface": "#FFF8F6",
-            "m3onBackground": "#FFDED9",
-            "m3onError": "#1A0005",
-            "m3onErrorContainer": "#FFD9DE",
-            "m3onPrimary": "#1A0005",
-            "m3onPrimaryContainer": "#FFD9DE",
-            "m3onPrimaryFixed": "#1A0005",
-            "m3onPrimaryFixedVariant": "#5C001A",
-            "m3onSecondary": "#1A0005",
-            "m3onSecondaryContainer": "#FFD9DE",
-            "m3onSecondaryFixed": "#1A0005",
-            "m3onSecondaryFixedVariant": "#5C0016",
-            "m3onSuccess": "#213528",
-            "m3onSuccessContainer": "#D1E9D6",
-            "m3onSurface": "#FFDED9",
-            "m3onSurfaceVariant": "#C1A4A0",
-            "m3onTertiary": "#1A0500",
-            "m3onTertiaryContainer": "#FFD9C9",
-            "m3onTertiaryFixed": "#1A0500",
-            "m3onTertiaryFixedVariant": "#5C1A00",
-            "m3outline": "#896F6C",
-            "m3outlineVariant": "#59433F",
-            "m3primary": "#FF0033",
-            "m3primaryContainer": "#6B0018",
-            "m3primaryFixed": "#FF0033",
-            "m3primaryFixedDim": "#D4002A",
+            "m3background": "#fff8f5",
+            "m3error": "#a73b21",
+            "m3errorContainer": "#fd795a",
+            "m3inverseOnSurface": "#a79b94",
+            "m3inversePrimary": "#fdb886",
+            "m3inverseSurface": "#130d09",
+            "m3onBackground": "#3d3027",
+            "m3onError": "#fff7f6",
+            "m3onErrorContainer": "#6e1400",
+            "m3onPrimary": "#fff7f4",
+            "m3onPrimaryContainer": "#62350e",
+            "m3onPrimaryFixed": "#492200",
+            "m3onPrimaryFixedVariant": "#6d3d16",
+            "m3onSecondary": "#fff7f4",
+            "m3onSecondaryContainer": "#674c39",
+            "m3onSecondaryFixed": "#533a28",
+            "m3onSecondaryFixedVariant": "#725642",
+            "m3onSuccess": "#ffffff",
+            "m3onSuccessContainer": "#0c1f13",
+            "m3onSurface": "#3d3027",
+            "m3onSurfaceVariant": "#6c5c52",
+            "m3onTertiary": "#fff9e6",
+            "m3onTertiaryContainer": "#5f5721",
+            "m3onTertiaryFixed": "#4c4510",
+            "m3onTertiaryFixedVariant": "#6a622a",
+            "m3outline": "#89776d",
+            "m3outlineVariant": "#c2aea2",
+            "m3primary": "#8b5122",
+            "m3primaryContainer": "#fdb886",
+            "m3primaryFixed": "#fdb886",
+            "m3primaryFixedDim": "#eeaa7a",
             "m3scrim": "#000000",
-            "m3secondary": "#FF3D5A",
-            "m3secondaryContainer": "#5A0016",
-            "m3secondaryFixed": "#FFB3C0",
-            "m3secondaryFixedDim": "#FF8FA0",
+            "m3secondary": "#755946",
+            "m3secondaryContainer": "#ffdcc5",
+            "m3secondaryFixed": "#ffdcc5",
+            "m3secondaryFixedDim": "#f3cdb5",
             "m3shadow": "#000000",
-            "m3success": "#B5CCBA",
-            "m3successContainer": "#374B3E",
-            "m3surface": "#140D0A",
-            "m3surfaceBright": "#3A2824",
-            "m3surfaceContainer": "#251613",
-            "m3surfaceContainerHigh": "#2C1C19",
-            "m3surfaceContainerHighest": "#33211E",
-            "m3surfaceContainerLow": "#1C100F",
-            "m3surfaceContainerLowest": "#000000",
-            "m3surfaceDim": "#140D0A",
-            "m3surfaceTint": "#FF0033",
-            "m3surfaceVariant": "#33211E",
-            "m3tertiary": "#FF5930",
-            "m3tertiaryContainer": "#5C1A00",
-            "m3tertiaryFixed": "#FFB59C",
-            "m3tertiaryFixedDim": "#FF8F6B"
+            "m3success": "#4f6354",
+            "m3successContainer": "#d1e8d5",
+            "m3surface": "#fff8f5",
+            "m3surfaceBright": "#fff8f5",
+            "m3surfaceContainer": "#fdeadf",
+            "m3surfaceContainerHigh": "#f8e4d9",
+            "m3surfaceContainerHighest": "#f4ded1",
+            "m3surfaceContainerLow": "#fff1e9",
+            "m3surfaceContainerLowest": "#ffffff",
+            "m3surfaceDim": "#ebd6c9",
+            "m3surfaceTint": "#87532a",
+            "m3surfaceVariant": "#f4ded1",
+            "m3tertiary": "#686028",
+            "m3tertiaryContainer": "#f9eca6",
+            "m3tertiaryFixed": "#f9eca6",
+            "m3tertiaryFixedDim": "#eade99"
         },
         "dockIconTheme": "",
         "fakeScreenRounding": 1,
         "favoriteThemes": [
         ],
         "iconTheme": "WhiteSur-dark",
+        "liquid": {
+            "adapt": 35,
+            "behind": "wallpaper",
+            "bevel": 64,
+            "blur": 3,
+            "bulge": 5,
+            "depth": 210,
+            "dispersion": 40,
+            "ior": 152,
+            "rim": 100,
+            "tint": 6
+        },
         "palette": {
             "accentColor": "#ffb3b0",
             "harmony": "accent",
-            "type": "auto"
+            "swapAccents": false,
+            "type": "scheme-vibrant"
         },
         "recentThemes": [
+            "custom"
         ],
         "shellScale": 1,
         "softenColors": false,
@@ -182,7 +196,7 @@
             "enableChrome": true,
             "enableClaudeCode": false,
             "enableFirefox": true,
-            "enableLimusic": false,
+            "enableLimusic": true,
             "enableNeovim": false,
             "enableOpenCode": true,
             "enablePearDesktop": true,
@@ -193,7 +207,7 @@
             "enableVSCode": true,
             "enableVesktop": true,
             "enableZed": true,
-            "previewSourcePath": "~/Imágenes/Wallpapers/wallhaven-e83pw8.png",
+            "previewSourcePath": "",
             "spicetifyTheme": "Inir",
             "terminalColorAdjustments": {
                 "backgroundBrightness": 0.5,
@@ -273,10 +287,10 @@
             "intervalMinutes": 30
         },
         "backdrop": {
-            "auroraOverlayOpacity": 0.38,
-            "blurRadius": 10,
+            "auroraOverlayOpacity": 0,
+            "blurRadius": 0,
             "contrast": 0,
-            "dim": 40,
+            "dim": 0,
             "enable": true,
             "enableAnimatedBlur": true,
             "enableAnimation": true,
@@ -366,11 +380,11 @@
             }
         },
         "effects": {
-            "blurRadius": 24,
-            "dim": 10,
-            "dynamicDim": 5,
+            "blurRadius": 0,
+            "dim": 0,
+            "dynamicDim": 0,
             "enableAnimatedBlur": false,
-            "enableBlur": true,
+            "enableBlur": false,
             "glyphs": {
                 "back": "#020205",
                 "c1": "#3a1c8f",
@@ -470,13 +484,13 @@
             "type": "random"
         },
         "videoPause": "covered",
-        "wallpaperPath": "~/Imágenes/Wallpapers/Yami Luminas - 1440p_calidad.mp4",
+        "wallpaperPath": "/home/USERNAME/Imágenes/Wallpapers/porpure girl.mkv",
         "wallpapersByMonitor": [
             {
                 "monitor": "eDP-1",
-                "path": "~/Imágenes/Wallpapers/Yami Luminas - 1440p_calidad.mp4",
+                "path": "/home/USERNAME/Imágenes/Wallpapers/porpure girl.mkv",
                 "workspaceFirst": 1,
-                "workspaceLast": 1
+                "workspaceLast": 2
             }
         ],
         "widgets": {
@@ -575,7 +589,7 @@
                     "useSineCookie": false
                 },
                 "cornerRadius": -1,
-                "dateScale": 100,
+                "dateScale": 110,
                 "dateStyle": "long",
                 "digital": {
                     "adaptToWallpaper": true,
@@ -608,6 +622,7 @@
                     "enable": false,
                     "text": ""
                 },
+                "shape": "Cookie9Sided",
                 "showBackground": false,
                 "showBorder": false,
                 "showDate": true,
@@ -616,26 +631,125 @@
                 "sizeClass": "",
                 "style": "digital",
                 "timeFormat": "system",
-                "timeScale": 100,
+                "timeScale": 85,
                 "useBlur": false,
                 "widgetOpacity": 100,
                 "widgetScale": 100,
-                "x": 100,
-                "y": 100
+                "x": 1536,
+                "y": 16
             },
             "controls": {
+                "backgroundOpacity": 0.16,
+                "borderOpacity": 0.2,
+                "borderWidth": 1,
+                "colorMode": "auto",
                 "cornerRadius": -1,
+                "dim": 0,
                 "enable": false,
                 "freeHeight": 0,
                 "freeWidth": 0,
                 "locked": false,
+                "palette": {
+                    "primary": "primary",
+                    "secondary": "secondary",
+                    "signal": "signal",
+                    "surface": "surface",
+                    "tertiary": "tertiary"
+                },
                 "placementStrategy": "free",
+                "set": "connect",
+                "showBackground": false,
+                "showBorder": false,
                 "sizeClass": "",
+                "style": "shapes",
+                "useBlur": false,
+                "widgetOpacity": 100,
                 "widgetScale": 100,
                 "x": 120,
                 "y": 420
             },
             "custom": {
+                "afterglyph": {
+                    "back": "#020205",
+                    "backgroundOpacity": 0.06,
+                    "borderOpacity": 0.08,
+                    "borderWidth": 1,
+                    "c1": "#3a1c8f",
+                    "c2": "#ff5fd2",
+                    "c3": "#fff3b0",
+                    "camera": false,
+                    "caption": false,
+                    "cell": 5,
+                    "charset": "signal",
+                    "colorMode": "auto",
+                    "contrast": 115,
+                    "cornerRadius": -1,
+                    "curve": 0,
+                    "custom": " .oO0@#",
+                    "cut": 16,
+                    "dim": 0,
+                    "drift": 0,
+                    "enable": false,
+                    "file": "",
+                    "fringe": 30,
+                    "glitch": 0,
+                    "glow": 60,
+                    "grain": 30,
+                    "hue": 0,
+                    "intro": "grow",
+                    "invert": false,
+                    "look": "signal",
+                    "mirror": "off",
+                    "motion": true,
+                    "outline": true,
+                    "palette": "source",
+                    "paper": false,
+                    "placementStrategy": "free",
+                    "plate": true,
+                    "pulse": true,
+                    "rain": 0,
+                    "rainbow": 0,
+                    "sat": 150,
+                    "scan": 0,
+                    "shimmer": 30,
+                    "source": "auto",
+                    "speed": 100,
+                    "strokes": 0,
+                    "subject": "auto",
+                    "sway": true,
+                    "turn": true,
+                    "widgetOpacity": 100,
+                    "widgetScale": 100,
+                    "word": "iNiR",
+                    "x": 240,
+                    "y": 240
+                },
+                "ascii-tree-live": {
+                    "backgroundOpacity": 0.06,
+                    "borderOpacity": 0.08,
+                    "borderWidth": 1,
+                    "colorMode": "auto",
+                    "cornerRadius": -1,
+                    "countdown": true,
+                    "dim": 0,
+                    "dropLength": 100,
+                    "dropOpacity": 85,
+                    "drops": 60,
+                    "enable": false,
+                    "freeHeight": 1080,
+                    "freeWidth": 1920,
+                    "garland": true,
+                    "gifts": true,
+                    "placementStrategy": "free",
+                    "snow": true,
+                    "speed": 100,
+                    "twinkle": 70,
+                    "widgetOpacity": 100,
+                    "widgetScale": 100,
+                    "wind": 30,
+                    "x": 0,
+                    "y": 0
+                },
                 "example-widget": {
                     "backgroundOpacity": 0.06,
                     "borderOpacity": 0.08,
@@ -660,37 +774,105 @@
                     "x": 300,
                     "y": 300
                 },
-                "lyrics": {
-                    "accent": true,
-                    "activeScale": 1.18,
-                    "align": "center",
+                "feather-live": {
+                    "backgroundOpacity": 0.06,
+                    "borderOpacity": 0.08,
+                    "borderWidth": 1,
+                    "colorMode": "auto",
+                    "contentHeight": 1080,
+                    "contentWidth": 1920,
+                    "cornerRadius": -1,
+                    "dim": 0,
+                    "dropLength": 90,
+                    "dropOpacity": 75,
+                    "drops": 10,
+                    "dust": false,
+                    "enable": false,
+                    "freeHeight": 1080,
+                    "freeWidth": 1920,
+                    "placementStrategy": "free",
+                    "speed": 55,
+                    "tumble": 60,
+                    "widgetOpacity": 100,
+                    "widgetScale": 100,
+                    "wind": 30,
+                    "x": 0,
+                    "y": 0
+                },
+                "firefly-live": {
                     "backgroundOpacity": 0.06,
                     "borderOpacity": 0.08,
                     "borderWidth": 1,
                     "colorMode": "auto",
                     "cornerRadius": -1,
                     "dim": 0,
+                    "dropLength": 100,
+                    "dropOpacity": 85,
+                    "drops": 50,
+                    "enable": false,
+                    "freeHeight": 1080,
+                    "freeWidth": 1920,
+                    "placementStrategy": "free",
+                    "pulse": 70,
+                    "speed": 100,
+                    "trails": true,
+                    "widgetOpacity": 100,
+                    "widgetScale": 100,
+                    "wind": 20,
+                    "x": 0,
+                    "y": 0
+                },
+                "inircam-widget": {
+                    "backgroundOpacity": 0.16,
+                    "borderOpacity": 0.2,
+                    "borderWidth": 1,
+                    "click": "pin",
+                    "colorMode": "auto",
+                    "columns": 2,
+                    "cornerRadius": -1,
+                    "dim": 0,
                     "enable": true,
-                    "fontFamily": "Noto Sans",
-                    "fontSize": 19,
+                    "placementStrategy": "free",
+                    "showBackground": true,
+                    "showCount": true,
+                    "useBlur": false,
+                    "widgetOpacity": 100,
+                    "widgetScale": 100,
+                    "x": 320,
+                    "y": 180
+                },
+                "lyrics": {
+                    "accent": true,
+                    "activeScale": 1.18,
+                    "align": "center",
+                    "backgroundOpacity": 0.06,
+                    "borderOpacity": 0.18,
+                    "borderWidth": 1,
+                    "colorMode": "auto",
+                    "cornerRadius": -1,
+                    "dim": 0,
+                    "enable": true,
+                    "fontFamily": "Z003",
+                    "fontSize": 24,
                     "glow": 100,
                     "italic": true,
                     "karaoke": true,
-                    "lineSpacing": 0.3,
-                    "lines": 5,
-                    "locked": false,
+                    "lineSpacing": 0.15,
+                    "lines": 7,
+                    "locked": true,
                     "placeholder": true,
-                    "placementStrategy": "center",
+                    "placementStrategy": "free",
                     "scrollStyle": "smooth",
                     "shadow": true,
                     "showBackground": false,
+                    "showBorder": false,
                     "syncOffset": 0,
                     "textCase": "normal",
-                    "weight": "medium",
+                    "weight": "bold",
                     "widgetOpacity": 100,
                     "widgetScale": 100,
-                    "x": 640,
-                    "y": 430
+                    "x": 630,
+                    "y": 280
                 },
                 "lyrics-pro": {
                     "accent": true,
@@ -703,7 +885,7 @@
                     "cornerRadius": -1,
                     "dim": 0,
                     "enable": false,
-                    "fontFamily": "theme",
+                    "fontFamily": "Z003",
                     "fontSize": 20,
                     "glow": 55,
                     "italic": true,
@@ -728,10 +910,10 @@
                 "music-bars": {
                     "accentStrength": 70,
                     "backgroundOpacity": 0.06,
-                    "barCount": 128,
+                    "barCount": 100,
                     "barMinHeight": 1,
                     "barOpacity": 100,
-                    "barRadius": 2,
+                    "barRadius": 6,
                     "barSpacing": 2,
                     "barsOrigin": "bottom",
                     "borderOpacity": 0.08,
@@ -748,9 +930,9 @@
                     "freeHeight": 150,
                     "freeWidth": 640,
                     "frequencyProfile": "flat",
-                    "glow": 100,
+                    "glow": 55,
                     "lineWidth": 2,
-                    "locked": false,
+                    "locked": true,
                     "organicCompression": 0,
                     "organicCoverSize": 51,
                     "organicGlow": 100,
@@ -780,10 +962,10 @@
                 "music-bars-2": {
                     "accentStrength": 70,
                     "backgroundOpacity": 0.06,
-                    "barCount": 128,
+                    "barCount": 100,
                     "barMinHeight": 1,
                     "barOpacity": 100,
-                    "barRadius": 2,
+                    "barRadius": 6,
                     "barSpacing": 2,
                     "barsOrigin": "bottom",
                     "borderOpacity": 0.08,
@@ -800,9 +982,9 @@
                     "freeHeight": 150,
                     "freeWidth": 640,
                     "frequencyProfile": "flat",
-                    "glow": 100,
+                    "glow": 55,
                     "lineWidth": 2,
-                    "locked": false,
+                    "locked": true,
                     "organicCompression": 0,
                     "organicCoverSize": 51,
                     "organicGlow": 100,
@@ -835,7 +1017,7 @@
                     "barCount": 128,
                     "barMinHeight": 1,
                     "barOpacity": 100,
-                    "barRadius": 2,
+                    "barRadius": 6,
                     "barSpacing": 2,
                     "barsOrigin": "bottom",
                     "borderOpacity": 0.08,
@@ -849,10 +1031,10 @@
                     "edgeSoftness": 28,
                     "enable": false,
                     "fillRatio": 90,
-                    "freeHeight": 150,
-                    "freeWidth": 640,
+                    "freeHeight": 200,
+                    "freeWidth": 1200,
                     "frequencyProfile": "flat",
-                    "glow": 100,
+                    "glow": 20,
                     "lineWidth": 2,
                     "locked": false,
                     "organicCompression": 0,
@@ -871,15 +1053,15 @@
                     "showBackground": false,
                     "showBorder": false,
                     "sizeClass": "large",
-                    "smoothing": 2,
+                    "smoothing": 3,
                     "useBlur": false,
                     "vizType": "bars",
                     "waveMode": "fill",
                     "waveOpacity": -1,
                     "widgetOpacity": 100,
                     "widgetScale": 100,
-                    "x": 80,
-                    "y": 700
+                    "x": 360,
+                    "y": 476
                 },
                 "music-bars-4": {
                     "accentStrength": 70,
@@ -887,7 +1069,7 @@
                     "barCount": 128,
                     "barMinHeight": 1,
                     "barOpacity": 100,
-                    "barRadius": 2,
+                    "barRadius": 6,
                     "barSpacing": 2,
                     "barsOrigin": "bottom",
                     "borderOpacity": 0.08,
@@ -904,7 +1086,7 @@
                     "freeHeight": 150,
                     "freeWidth": 640,
                     "frequencyProfile": "flat",
-                    "glow": 100,
+                    "glow": 0,
                     "lineWidth": 2,
                     "locked": false,
                     "organicCompression": 0,
@@ -919,13 +1101,13 @@
                     "paletteMode": "cava",
                     "placementStrategy": "free",
                     "preset": "default",
-                    "rotation": 0,
+                    "rotation": 90,
                     "showBackground": false,
                     "showBorder": false,
                     "sizeClass": "large",
                     "smoothing": 2,
                     "useBlur": false,
-                    "vizType": "bars",
+                    "vizType": "wave",
                     "waveMode": "fill",
                     "waveOpacity": -1,
                     "widgetOpacity": 100,
@@ -958,13 +1140,13 @@
                     "cornerRadius": -1,
                     "dim": 0,
                     "dropLength": 100,
-                    "dropOpacity": 30,
-                    "drops": 70,
+                    "dropOpacity": 50,
+                    "drops": 115,
                     "enable": false,
                     "freeHeight": 1080,
                     "freeWidth": 1920,
                     "placementStrategy": "free",
-                    "speed": 100,
+                    "speed": 110,
                     "widgetOpacity": 100,
                     "widgetScale": 100,
                     "x": 0,
@@ -978,13 +1160,65 @@
                     "fitMode": "cover",
                     "frameTone": "auto",
                     "padding": 4
+                },
+                "sakura-live": {
+                    "backgroundOpacity": 0.06,
+                    "borderOpacity": 0.08,
+                    "borderWidth": 1,
+                    "colorMode": "auto",
+                    "contentHeight": 1080,
+                    "contentWidth": 1920,
+                    "cornerRadius": -1,
+                    "dim": 0,
+                    "dropLength": 100,
+                    "dropOpacity": 85,
+                    "drops": 45,
+                    "enable": false,
+                    "freeHeight": 1080,
+                    "freeWidth": 1920,
+                    "placementStrategy": "free",
+                    "speed": 100,
+                    "tumble": 60,
+                    "widgetOpacity": 100,
+                    "widgetScale": 100,
+                    "wind": 40,
+                    "x": 0,
+                    "y": 0
+                },
+                "snow-live": {
+                    "always": true,
+                    "backgroundOpacity": 0.06,
+                    "borderOpacity": 0.08,
+                    "borderWidth": 1,
+                    "colorMode": "auto",
+                    "contentHeight": 1080,
+                    "contentWidth": 1920,
+                    "cornerRadius": -1,
+                    "crystals": true,
+                    "dim": 0,
+                    "dropLength": 90,
+                    "dropOpacity": 55,
+                    "drops": 120,
+                    "enable": false,
+                    "freeHeight": 1080,
+                    "freeWidth": 1920,
+                    "locked": false,
+                    "placementStrategy": "free",
+                    "showBackground": true,
+                    "speed": 85,
+                    "useBlur": false,
+                    "widgetOpacity": 100,
+                    "widgetScale": 100,
+                    "wind": 40,
+                    "x": 0,
+                    "y": 0
                 }
             },
             "customImage": {
                 "dim": 0,
                 "enable": false,
                 "fitMode": "contain",
-                "folder": "~/Descargas/jpg(1)",
+                "folder": "/home/USERNAME/Descargas/jpg(1)",
                 "freeHeight": 0,
                 "freeWidth": 0,
                 "intervalSeconds": 30,
@@ -998,7 +1232,7 @@
                     "surface": "surface",
                     "tertiary": "tertiary"
                 },
-                "path": "~/Descargas/The darkness is soothing.jpg",
+                "path": "/home/USERNAME/Descargas/The darkness is soothing.jpg",
                 "placementStrategy": "free",
                 "shape": "Cookie6Sided",
                 "sizeClass": "",
@@ -1019,8 +1253,8 @@
                 "enable": true,
                 "freeHeight": 0,
                 "freeWidth": 0,
-                "instrumentMarks": true,
-                "locked": false,
+                "instrumentMarks": false,
+                "locked": true,
                 "palette": {
                     "primary": "primary",
                     "secondary": "secondary",
@@ -1055,7 +1289,7 @@
                 "freeHeight": 0,
                 "freeWidth": 0,
                 "hourLabels": true,
-                "locked": false,
+                "locked": true,
                 "palette": {
                     "primary": "primary",
                     "secondary": "secondary",
@@ -1069,6 +1303,7 @@
                 "showDate": true,
                 "showIcon": true,
                 "sizeClass": "",
+                "span": "day",
                 "style": "ticks",
                 "useBlur": false,
                 "widgetOpacity": 100,
@@ -1095,7 +1330,7 @@
             "editCard": true,
             "editGrid": {
                 "size": 64,
-                "snap": true
+                "snap": false
             },
             "editorial": {
                 "backgroundOpacity": 0.12,
@@ -1122,7 +1357,7 @@
                 "showBackground": false,
                 "showBorder": false,
                 "sizeClass": "",
-                "style": "poster",
+                "style": "quote",
                 "title": "Make room for wonder.",
                 "useBlur": false,
                 "widgetOpacity": 100,
@@ -1130,6 +1365,28 @@
                 "x": 100,
                 "y": 300
             },
+            "familyDesktops": 1,
+            "familyEnables": [
+                {
+                    "family": "ii",
+                    "widgets": {
+                        "custom.inircam-widget": false,
+                        "custom.lyrics-pro": false,
+                        "custom.snow-live": false
+                    }
+                }
+            ],
+            "familyLayerOrders": [
+                {
+                    "family": "ii",
+                    "order": [
+                        "eDP-1::stack:smuslo6rk",
+                        "eDP-1::japaneseTypography",
+                        "eDP-1::custom.rain-live",
+                        "eDP-1::mediaControls"
+                    ]
+                }
+            ],
             "imageConverter": {
                 "backgroundOpacity": 0.22,
                 "borderOpacity": 0.22,
@@ -1181,7 +1438,7 @@
                 "latinFontFamily": "",
                 "latinWeight": 600,
                 "letterSpacing": 2,
-                "locked": false,
+                "locked": true,
                 "mirrorLayout": false,
                 "outlineColor": "#000000",
                 "outlineOpacity": 0,
@@ -1239,13 +1496,34 @@
                 "eDP-1::mediaControls"
             ],
             "lyrics": {
+                "backgroundOpacity": 0.16,
+                "borderOpacity": 0.2,
+                "borderWidth": 1,
+                "colorMode": "auto",
                 "cornerRadius": -1,
+                "dim": 0,
                 "enable": false,
+                "fontStyle": "normal",
                 "freeHeight": 0,
                 "freeWidth": 0,
+                "idleFade": true,
+                "lines": "two",
                 "locked": false,
+                "outline": true,
+                "palette": {
+                    "primary": "primary",
+                    "secondary": "secondary",
+                    "signal": "signal",
+                    "surface": "surface",
+                    "tertiary": "tertiary"
+                },
                 "placementStrategy": "free",
+                "showBackground": false,
+                "showBorder": false,
                 "sizeClass": "",
+                "style": "words",
+                "useBlur": false,
+                "widgetOpacity": 100,
                 "widgetScale": 100,
                 "x": 520,
                 "y": 600
@@ -1293,7 +1571,7 @@
                 "enable": true,
                 "freeHeight": 0,
                 "freeWidth": 0,
-                "locked": false,
+                "locked": true,
                 "lyricsExpanded": false,
                 "organicCompression": 0,
                 "organicGlow": 100,
@@ -1313,8 +1591,8 @@
                 },
                 "placementStrategy": "free",
                 "playerPreset": "visualizer",
-                "showBackground": true,
-                "showBorder": true,
+                "showBackground": false,
+                "showBorder": false,
                 "sizeClass": "",
                 "useBlur": false,
                 "visualizerAccentStrength": 70,
@@ -1430,6 +1708,267 @@
             },
             "outputOverrides": [
                 {
+                    "familyLayouts": {
+                        "ii": {
+                            "arranged": true,
+                            "height": 1080,
+                            "layoutVersion": 1,
+                            "widgets": {
+                                "battery": {
+                                    "placementStrategy": "free",
+                                    "sizeClass": "medium",
+                                    "x": 1024,
+                                    "y": 385
+                                },
+                                "calendarUpcoming": {
+                                    "placementStrategy": "free",
+                                    "x": 867,
+                                    "y": 385
+                                },
+                                "clock": {
+                                    "locked": false,
+                                    "placementStrategy": "free",
+                                    "sizeClass": "medium",
+                                    "x": 896,
+                                    "y": 385
+                                },
+                                "custom.example-widget": {
+                                    "placementStrategy": "free",
+                                    "x": 438,
+                                    "y": 436
+                                },
+                                "custom.inircam-widget": {
+                                    "placementStrategy": "free",
+                                    "x": 1158,
+                                    "y": 376
+                                },
+                                "custom.lyrics": {
+                                    "locked": false,
+                                    "placementStrategy": "leastBusy",
+                                    "widgetScale": 70,
+                                    "x": 1418,
+                                    "y": 315
+                                },
+                                "custom.lyrics-pro": {
+                                    "placementStrategy": "free",
+                                    "widgetScale": 102,
+                                    "x": 863,
+                                    "y": 80
+                                },
+                                "custom.mascot-beat": {
+                                    "placementStrategy": "free",
+                                    "x": 1670,
+                                    "y": 667
+                                },
+                                "custom.matrix-rain": {
+                                    "placementStrategy": "free",
+                                    "x": 1098,
+                                    "y": 605
+                                },
+                                "custom.music-bars": {
+                                    "freeHeight": 398,
+                                    "freeWidth": 730,
+                                    "locked": true,
+                                    "placementStrategy": "free",
+                                    "sizeClass": "medium",
+                                    "widgetScale": 120,
+                                    "x": 1031,
+                                    "y": 602
+                                },
+                                "custom.music-bars-2": {
+                                    "freeHeight": 379,
+                                    "freeWidth": 709,
+                                    "locked": true,
+                                    "placementStrategy": "free",
+                                    "sizeClass": "medium",
+                                    "widgetScale": 120,
+                                    "x": 0,
+                                    "y": 625
+                                },
+                                "custom.music-bars-3": {
+                                    "placementStrategy": "free",
+                                    "x": 360,
+                                    "y": 476
+                                },
+                                "custom.perfiles": {
+                                    "placementStrategy": "free",
+                                    "widgetScale": 100,
+                                    "x": 24,
+                                    "y": 24
+                                },
+                                "custom.rain-live": {
+                                    "locked": false,
+                                    "widgetScale": 100,
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "custom.rick-frame": {
+                                    "placementStrategy": "free",
+                                    "x": 1554,
+                                    "y": 526
+                                },
+                                "custom.sentinel": {
+                                    "freeHeight": 128,
+                                    "freeWidth": 296,
+                                    "placementStrategy": "free",
+                                    "x": 1612,
+                                    "y": 628
+                                },
+                                "custom.snow-live": {
+                                    "placementStrategy": "free",
+                                    "x": 0,
+                                    "y": 0
+                                },
+                                "customImage": {
+                                    "freeHeight": 246,
+                                    "freeWidth": 368,
+                                    "locked": false,
+                                    "placementStrategy": "free",
+                                    "sizeClass": "medium",
+                                    "x": 805,
+                                    "y": 426
+                                },
+                                "dateBadge": {
+                                    "freeHeight": 0,
+                                    "freeWidth": 0,
+                                    "placementStrategy": "free",
+                                    "sizeClass": "medium",
+                                    "x": 1552,
+                                    "y": 80
+                                },
+                                "dayProgress": {
+                                    "freeHeight": 0,
+                                    "freeWidth": 0,
+                                    "placementStrategy": "free",
+                                    "sizeClass": "medium",
+                                    "x": 1552,
+                                    "y": 835
+                                },
+                                "editorial": {
+                                    "placementStrategy": "free",
+                                    "x": 714,
+                                    "y": 148
+                                },
+                                "imageConverter": {
+                                    "placementStrategy": "free",
+                                    "x": 1482,
+                                    "y": 170
+                                },
+                                "japaneseTypography": {
+                                    "freeHeight": 644,
+                                    "freeWidth": 368,
+                                    "placementStrategy": "free",
+                                    "sizeClass": "large",
+                                    "x": 54,
+                                    "y": 60
+                                },
+                                "mascot": {
+                                    "locked": false,
+                                    "placementStrategy": "free",
+                                    "x": 1707,
+                                    "y": 865
+                                },
+                                "mediaControls": {
+                                    "placementStrategy": "free",
+                                    "sizeClass": "medium",
+                                    "widgetScale": 78,
+                                    "x": 54,
+                                    "y": 692
+                                },
+                                "monthCalendar": {
+                                    "freeHeight": 0,
+                                    "freeWidth": 0,
+                                    "placementStrategy": "free",
+                                    "sizeClass": "large",
+                                    "x": 827,
+                                    "y": 293
+                                },
+                                "music-bars": {
+                                    "freeHeight": 150,
+                                    "freeWidth": 640,
+                                    "locked": false,
+                                    "placementStrategy": "free",
+                                    "widgetScale": 100,
+                                    "x": 80,
+                                    "y": 880
+                                },
+                                "music-bars-2": {
+                                    "freeHeight": 150,
+                                    "freeWidth": 640,
+                                    "locked": false,
+                                    "placementStrategy": "free",
+                                    "widgetScale": 100,
+                                    "x": 1200,
+                                    "y": 880
+                                },
+                                "newsTicker": {
+                                    "placementStrategy": "free",
+                                    "x": 438,
+                                    "y": 256
+                                },
+                                "notes": {
+                                    "placementStrategy": "free",
+                                    "x": 972,
+                                    "y": 52
+                                },
+                                "shape": {
+                                    "placementStrategy": "free",
+                                    "x": 896,
+                                    "y": 385
+                                },
+                                "systemMonitor": {
+                                    "locked": false,
+                                    "placementStrategy": "free",
+                                    "sizeClass": "medium",
+                                    "widgetScale": 100,
+                                    "x": 1552,
+                                    "y": 385
+                                },
+                                "timers": {
+                                    "placementStrategy": "free",
+                                    "x": 1548,
+                                    "y": 334
+                                },
+                                "todo": {
+                                    "placementStrategy": "free",
+                                    "x": 108,
+                                    "y": 437
+                                },
+                                "uptime": {
+                                    "locked": false,
+                                    "placementStrategy": "free",
+                                    "x": 1648,
+                                    "y": 628
+                                },
+                                "userCard": {
+                                    "placementStrategy": "free",
+                                    "x": 1596,
+                                    "y": 427
+                                },
+                                "visualizer": {
+                                    "freeWidth": 203,
+                                    "placementStrategy": "free",
+                                    "widgetScale": 100,
+                                    "x": 94,
+                                    "y": 413
+                                },
+                                "weather": {
+                                    "freeHeight": 133,
+                                    "freeWidth": 278,
+                                    "placementStrategy": "free",
+                                    "sizeClass": "medium",
+                                    "x": 68,
+                                    "y": 828
+                                },
+                                "worldClock": {
+                                    "placementStrategy": "free",
+                                    "x": 551,
+                                    "y": 269
+                                }
+                            },
+                            "width": 1920
+                        }
+                    },
                     "height": 1080,
                     "layoutVersion": 1,
                     "output": "eDP-1",
@@ -1467,8 +2006,6 @@
                             "x": 896,
                             "y": 385
                         },
-                        "controls": {
-                        },
                         "custom": {
                             "lyrics-pro": {
                                 "placementStrategy": "free",
@@ -1482,13 +2019,12 @@
                             "x": 438,
                             "y": 436
                         },
-                        "custom.holo-globe": {
-                        },
                         "custom.lyrics": {
+                            "locked": false,
                             "placementStrategy": "free",
-                            "widgetScale": 100,
-                            "x": 1260,
-                            "y": 410
+                            "widgetScale": 50,
+                            "x": 350,
+                            "y": 195
                         },
                         "custom.lyrics-pro": {
                             "placementStrategy": "free",
@@ -1507,39 +2043,29 @@
                             "y": 605
                         },
                         "custom.music-bars": {
-                            "freeHeight": 279,
+                            "freeHeight": 398,
                             "freeWidth": 730,
+                            "locked": true,
                             "placementStrategy": "free",
                             "sizeClass": "medium",
                             "widgetScale": 120,
-                            "x": 1044,
-                            "y": 745
+                            "x": 1031,
+                            "y": 602
                         },
                         "custom.music-bars-2": {
-                            "freeHeight": 267,
+                            "freeHeight": 379,
                             "freeWidth": 709,
+                            "locked": true,
                             "placementStrategy": "free",
                             "sizeClass": "medium",
                             "widgetScale": 120,
                             "x": 0,
-                            "y": 760
+                            "y": 625
                         },
                         "custom.music-bars-3": {
-                            "freeHeight": 140,
-                            "freeWidth": 560,
-                            "locked": false,
                             "placementStrategy": "free",
-                            "sizeClass": "medium",
-                            "x": 1290,
-                            "y": 320
-                        },
-                        "custom.music-bars-4": {
-                            "freeHeight": 140,
-                            "freeWidth": 560,
-                            "placementStrategy": "free",
-                            "sizeClass": "medium",
-                            "x": 1290,
-                            "y": 490
+                            "x": 360,
+                            "y": 476
                         },
                         "custom.perfiles": {
                             "placementStrategy": "free",
@@ -1597,7 +2123,7 @@
                             "placementStrategy": "free",
                             "sizeClass": "medium",
                             "x": 1552,
-                            "y": 843
+                            "y": 835
                         },
                         "editorial": {
                             "palette.primary": "primary",
@@ -1638,8 +2164,8 @@
                             "placementStrategy": "free",
                             "sizeClass": "medium",
                             "widgetScale": 78,
-                            "x": 55,
-                            "y": 668
+                            "x": 54,
+                            "y": 692
                         },
                         "monthCalendar": {
                             "freeHeight": 0,
@@ -1679,8 +2205,6 @@
                             "text": "",
                             "x": 972,
                             "y": 52
-                        },
-                        "screenTime": {
                         },
                         "shape": {
                             "placementStrategy": "free",
@@ -1730,8 +2254,8 @@
                             "placementStrategy": "free",
                             "widgetOpacity": 100,
                             "widgetScale": 100,
-                            "x": 102,
-                            "y": 412
+                            "x": 94,
+                            "y": 413
                         },
                         "weather": {
                             "freeHeight": 133,
@@ -1753,13 +2277,31 @@
                 }
             ],
             "palette": {
+                "backgroundOpacity": 0.16,
+                "borderOpacity": 0.2,
+                "borderWidth": 1,
+                "colorMode": "auto",
                 "cornerRadius": -1,
+                "dim": 0,
                 "enable": false,
                 "freeHeight": 0,
                 "freeWidth": 0,
                 "locked": false,
+                "palette": {
+                    "primary": "primary",
+                    "secondary": "secondary",
+                    "signal": "signal",
+                    "surface": "surface",
+                    "tertiary": "tertiary"
+                },
                 "placementStrategy": "free",
+                "showBackground": true,
+                "showBorder": true,
+                "showHex": true,
                 "sizeClass": "",
+                "style": "swatches",
+                "useBlur": false,
+                "widgetOpacity": 100,
                 "widgetScale": 100,
                 "x": 120,
                 "y": 600
@@ -1860,8 +2402,8 @@
                 "useBlur": false,
                 "widgetOpacity": 100,
                 "widgetScale": 100,
-                "x": 50,
-                "y": 400
+                "x": 1536,
+                "y": 888
             },
             "timers": {
                 "backgroundOpacity": 0,
@@ -1997,7 +2539,7 @@
                 "barCount": 84,
                 "barMinHeight": 1,
                 "barOpacity": 100,
-                "barRadius": 2,
+                "barRadius": 6,
                 "barSpacing": 2,
                 "barsOrigin": "bottom",
                 "borderOpacity": 0.2,
@@ -2013,7 +2555,7 @@
                 "freeWidth": 0,
                 "frequencyProfile": "flat",
                 "lineWidth": 2,
-                "locked": false,
+                "locked": true,
                 "organicCompression": 0,
                 "organicCoverSize": 51,
                 "organicGlow": 100,
@@ -2048,7 +2590,7 @@
             },
             "weather": {
                 "backgroundOpacity": 0.16,
-                "borderOpacity": 0.2,
+                "borderOpacity": 0,
                 "borderWidth": 1,
                 "colorMode": "auto",
                 "conditionOpacity": 0.7,
@@ -2058,7 +2600,7 @@
                 "freeHeight": 0,
                 "freeWidth": 0,
                 "iconSize": 80,
-                "locked": false,
+                "locked": true,
                 "padding": 20,
                 "palette": {
                     "primary": "primary",
@@ -2071,7 +2613,7 @@
                 "preset": "default",
                 "shape": "pill",
                 "showBackground": true,
-                "showBorder": true,
+                "showBorder": false,
                 "showCondition": false,
                 "showIcon": true,
                 "showMetrics": true,
@@ -2137,11 +2679,11 @@
             "enable": false,
             "threshold": 80
         },
-        "critical": 5,
+        "critical": 10,
         "full": 101,
-        "low": 20,
+        "low": 30,
         "notifyFull": true,
-        "suspend": 3
+        "suspend": 8
     },
     "booru": {
         "allowNsfw": false,
@@ -2262,6 +2804,7 @@
         "irisLock",
         "irisPolkit"
     ],
+    "factoryPanels": 1,
     "familyCycle": [
         "iris",
         "waffle",
@@ -2286,7 +2829,7 @@
     },
     "hotspot": {
         "band": "bg",
-        "password": "",
+        "password": "inirhotspot",
         "ssid": "iNiR Hotspot"
     },
     "hub": {
@@ -2309,6 +2852,7 @@
             "screenOffTimeout": 120,
             "suspendTimeout": 600
         },
+        "restTimeout": 0,
         "screenOffTimeout": 300,
         "suspendTimeout": 0
     },
@@ -2387,6 +2931,7 @@
                 "weight": "regular"
             },
             "inkStyle": "washi",
+            "intensity": 85,
             "language": "iris",
             "leak": {
                 "backdrop": "picture",
@@ -2447,6 +2992,11 @@
             "saved": [
             ],
             "scheme": "auto",
+            "settingsAside": [
+                "profile",
+                "page",
+                "player"
+            ],
             "settingsHome": [
                 "iris.appearance.scheme",
                 "iris.appearance.accent",
@@ -2456,10 +3006,32 @@
                 "nightLight",
                 "gameMode"
             ],
+            "settingsHomeArt": "flow",
+            "settingsHomeBlocks": [
+                "everyday",
+                "deck",
+                "groups",
+                "index"
+            ],
+            "settingsHomeGreeting": "name",
             "settingsHost": "overlay",
             "settingsLayout": "sidebar",
+            "settingsNav": [
+                "hub",
+                "look",
+                "islandDock",
+                "desk",
+                "compositor",
+                "tools",
+                "media",
+                "notifications",
+                "devices",
+                "lockLogin",
+                "foot"
+            ],
             "settingsOriginal": false,
             "settingsPanel": "prism",
+            "settingsPlayer": "cover",
             "settingsRail": "auto",
             "signal": "nothing",
             "streak": {
@@ -2548,6 +3120,7 @@
                     "speed": 100
                 }
             },
+            "swapAccents": false,
             "texture": "solid",
             "theme": {
                 "accentHue": 212,
@@ -2585,7 +3158,7 @@
                 "text": 100,
                 "weight": "regular"
             },
-            "themeColoursOnly": false,
+            "themeColoursOnly": true,
             "themeId": "liquid-glass",
             "tint": 0,
             "titleFontFamily": "",
@@ -2594,19 +3167,19 @@
                     "colour": 100,
                     "tone": 0,
                     "warmth": 20,
-                    "widgets": 100
+                    "widgetColour": 80
                 },
                 "ink": {
                     "colour": 100,
                     "tone": 0,
                     "warmth": 50,
-                    "widgets": 120
+                    "widgetColour": 95
                 },
                 "light": {
                     "colour": 85,
                     "tone": 0,
                     "warmth": 38,
-                    "widgets": 110
+                    "widgetColour": 75
                 }
             },
             "variant": "tonalSpot"
@@ -2638,6 +3211,14 @@
             "clockScale": 100,
             "clockStyle": "dateTime",
             "composition": "cluster",
+            "custom": {
+                "center": [
+                ],
+                "end": [
+                ],
+                "start": [
+                ]
+            },
             "design": "halo",
             "designFace": true,
             "desktopBanner": "wallpaper",
@@ -2789,12 +3370,12 @@
             "pieces": [
             ],
             "piecesSide": "end",
+            "plates": "zones",
             "position": "left",
             "reserveSpace": true,
             "revealOnEmpty": true,
             "rightModules": [
             ],
-            "rise": "deep",
             "satelliteGap": 8,
             "satelliteScale": 100,
             "screenList": [
@@ -2802,8 +3383,10 @@
             "scrollAction": "volume",
             "scrollBubbles": true,
             "shape": "auto",
+            "spectrum": "off",
             "strip": "clear",
             "sunLight": true,
+            "tonal": false,
             "trailing": "controls"
         },
         "bubbles": {
@@ -3184,6 +3767,7 @@
         "notifications": {
             "duration": 4000,
             "fullscreen": true,
+            "position": "island",
             "width": 380
         },
         "orbit": {
@@ -3253,6 +3837,8 @@
                 "alignment": "center",
                 "enable": true,
                 "expanded": [
+                    "mixer",
+                    "calendar"
                 ],
                 "height": 88,
                 "hoverReveal": false,
@@ -3262,7 +3848,13 @@
                 "sections": [
                     "media",
                     "tasks",
-                    "notes"
+                    "notes",
+                    "calendar",
+                    "weather",
+                    "notifications",
+                    "focus",
+                    "system",
+                    "mixer"
                 ],
                 "width": 380
             },
@@ -3277,9 +3869,15 @@
                 "pinned": false,
                 "reserveSpace": true,
                 "sections": [
+                    "media",
+                    "tasks",
+                    "notes",
                     "calendar",
                     "weather",
-                    "notifications"
+                    "notifications",
+                    "focus",
+                    "system",
+                    "mixer"
                 ],
                 "width": 380
             }
@@ -3318,8 +3916,6 @@
             "motion": true,
             "onlineSort": "top",
             "picker": "iris",
-            "pinned": [
-            ],
             "ratio": "screen",
             "sort": "newest",
             "sources": [
@@ -3337,10 +3933,12 @@
             "material": "glass",
             "opacity": 100,
             "outline": "auto",
+            "prism": "quiet",
+            "prismGrain": 100,
+            "prismLight": "white",
             "radius": 30,
             "rim": false,
             "tint": "wallpaper",
-            "vibrance": 85,
             "weight": "light"
         }
     },
@@ -3546,7 +4144,7 @@
             "activeWindow": {
                 "showTitle": false
             },
-            "appearanceStyle": "frame",
+            "appearanceStyle": "scenic",
             "autoHide": {
                 "enable": false,
                 "hoverRegionWidth": 2,
@@ -3568,7 +4166,7 @@
                 "timeFontFamily": "",
                 "timePixelSize": 0
             },
-            "cornerStyle": 0,
+            "cornerStyle": 1,
             "customRounding": -1,
             "edgeModulesLayout": {
                 "leftOrder": [
@@ -3723,7 +4321,7 @@
                 }
             },
             "media": {
-                "maxWidth": 220
+                "maxWidth": 130
             },
             "modules": {
                 "activeWindow": true,
@@ -3867,7 +4465,7 @@
             "verbose": true,
             "vertical": false,
             "vignette": {
-                "enabled": false,
+                "enabled": true,
                 "intensity": 0.6,
                 "radius": 0.5
             },
@@ -3989,9 +4587,12 @@
             "hoverToReveal": false,
             "iconSize": 35,
             "keepPreviewOnClick": false,
+            "lift": 0,
             "maxIndicatorDots": 5,
             "minimizeUnfocused": false,
             "monochromeIcons": true,
+            "notchJoin": 28,
+            "notchRadius": 24,
             "notificationBadge": true,
             "pinnedOnStartup": false,
             "position": "bottom",
@@ -4002,9 +4603,22 @@
             "showBackground": true,
             "showOnDesktop": true,
             "smartIndicator": true,
-            "style": "pill"
+            "style": "pill",
+            "styleBeforeNotch": "m3"
         },
         "factoryLook": 1,
+        "frame": {
+            "bodyRadius": -1,
+            "groupedBar": true,
+            "joinRadius": 28,
+            "radius": 24,
+            "reserveSpace": true,
+            "smoothing": 100,
+            "width": 8
+        },
+        "framed": false,
+        "glassEdge": 8,
+        "glassOpacity": 72,
         "lock": {
             "blur": {
                 "enable": true,
@@ -4033,6 +4647,7 @@
             },
             "widgets": {
                 "hintText": true,
+                "lyrics": false,
                 "media": true,
                 "powerButtons": true,
                 "weather": true
@@ -4393,13 +5008,13 @@
             "aurora": {
                 "customPreset": "",
                 "transparency": {
-                    "layer": 0.4,
-                    "overlay": 0.38,
-                    "popup": 0.42,
-                    "subSurface": 0.52,
-                    "tooltip": 0.35
+                    "layer": 0.32,
+                    "overlay": 1,
+                    "popup": 0.32,
+                    "subSurface": 0.81,
+                    "tooltip": 0.28
                 },
-                "wallpaperColor": 0.55
+                "wallpaperColor": 1
             },
             "desaturation": {
                 "bar": true,
@@ -4439,7 +5054,7 @@
                 "warmth": 0.55
             },
             "extraBackgroundTint": true,
-            "globalStyle": "aurora",
+            "globalStyle": "liquid",
             "globalStyleCornerStyles": {
                 "angel": 1,
                 "aurora": 0,
@@ -4447,6 +5062,7 @@
                 "cookie": 1,
                 "editorial": 1,
                 "inir": 1,
+                "liquid": 1,
                 "material": 1,
                 "regalia": 1,
                 "zzz": 0
@@ -4531,6 +5147,241 @@
         "mode": "local",
         "topic": "WORLD"
     },
+    "nihil": {
+        "apps": {
+            "animation": "default",
+            "center": false,
+            "columns": 0,
+            "content": "noFavorites",
+            "customOrder": [
+            ],
+            "folders": [
+            ],
+            "iconSize": -1,
+            "incompletePages": false,
+            "lastPage": 0,
+            "names": "ellipsized",
+            "order": "custom",
+            "orientation": "vertical",
+            "packageBadge": true,
+            "pageArrows": true,
+            "pageIndicators": true,
+            "performance": false,
+            "rememberPage": false,
+            "rows": 0,
+            "spacing": 20,
+            "usage": {
+            }
+        },
+        "attention": {
+            "favoritesNotify": false,
+            "mode": "show"
+        },
+        "backdrop": {
+            "glow": 1,
+            "pattern": 0,
+            "variation": 0.37
+        },
+        "dash": {
+            "click": "activate",
+            "iconSize": 48,
+            "isolateWorkspace": false,
+            "menuCloseOnWorkspace": true,
+            "menuForceQuit": true,
+            "menuMoveApp": true,
+            "menuThumbnail": true,
+            "opacity": 0.2,
+            "position": "left",
+            "radius": 20,
+            "runningDots": true,
+            "runningStyle": "dot",
+            "scroll": "cycleWindowsAll",
+            "showApps": "end",
+            "tone": "default"
+        },
+        "dashboard": {
+            "alignment": "center",
+            "dim": 0.22,
+            "height": 600,
+            "presentation": "dashboard",
+            "sidebar": "full",
+            "width": 960
+        },
+        "dock": {
+            "appGrid": true,
+            "clickMinimizes": true,
+            "iconSize": 36,
+            "magnify": 0.18,
+            "margin": 8,
+            "opacity": 0.6,
+            "position": "bottom",
+            "previewDelay": 420,
+            "previews": true,
+            "radius": 22,
+            "screenList": [
+            ],
+            "style": "float",
+            "tone": "default",
+            "visibility": "desktop"
+        },
+        "factoryLook": 1,
+        "folders": {
+            "activePreview": false,
+            "center": true,
+            "closeButton": true,
+            "columns": 0,
+            "iconSize": -1,
+            "order": "custom",
+            "previewGrid": 2,
+            "removeButton": "click",
+            "rows": 0,
+            "spacing": 12
+        },
+        "lock": {
+            "blur": true,
+            "showBattery": true
+        },
+        "look": {
+            "accent": "white",
+            "blur": true,
+            "corners": 1,
+            "customAccent": "#9CCBF2",
+            "edgeGlow": 1,
+            "edgeLight": 1,
+            "font": "geist",
+            "glass": 0.62,
+            "grain": 0.25,
+            "material": "smoke",
+            "motion": 1,
+            "ribWidth": 14,
+            "scale": 1,
+            "scheme": "dark",
+            "shadow": 1,
+            "tint": 0,
+            "titleFont": "geist"
+        },
+        "modules": {
+            "appGrid": true,
+            "dash": true,
+            "dock": true,
+            "focus": true,
+            "hotCorner": true,
+            "media": true,
+            "notifications": true,
+            "osd": true,
+            "panel": true,
+            "search": true,
+            "switcher": true,
+            "thumbnails": true
+        },
+        "motion": {
+            "open": "rise",
+            "speed": 1
+        },
+        "notifications": {
+            "maxVisible": 4,
+            "position": "top"
+        },
+        "osd": {
+            "holdMs": 1400,
+            "position": "bottom"
+        },
+        "overview": {
+            "backdrop": "wallpaper",
+            "backdropWallpaper": 0.6,
+            "escapeKey": "default",
+            "highlight": "bold",
+            "hotCorner": "topLeft",
+            "hotCornerAction": "windows",
+            "hotCornerFullscreen": false,
+            "hotCornerRipples": true,
+            "pageShortcuts": true,
+            "sortWindows": "position",
+            "startup": "desktop",
+            "superKey": "follow",
+            "superKeyDouble": "apps"
+        },
+        "panel": {
+            "date": true,
+            "margin": 10,
+            "order": [
+                "logo",
+                "workspaces",
+                "windows",
+                "media",
+                "focus",
+                "clipboard",
+                "wallpapers",
+                "tray",
+                "status",
+                "clock",
+                "power"
+            ],
+            "overviewStyle": "same",
+            "parts": {
+                "clipboard": "off",
+                "clock": "end",
+                "focus": "off",
+                "logo": "start",
+                "media": "center",
+                "power": "end",
+                "status": "end",
+                "tray": "end",
+                "wallpapers": "off",
+                "windows": "start",
+                "workspaces": "start"
+            },
+            "position": "left",
+            "screenList": [
+            ],
+            "style": "float",
+            "thickness": 52,
+            "trayMax": 6,
+            "visibility": "always",
+            "windowsMax": 8,
+            "workspaceStyle": "dots"
+        },
+        "profile": "vertical",
+        "results": {
+            "activateSettings": "switch",
+            "appsMode": "view",
+            "fuzzy": false,
+            "iconSize": 0,
+            "includeSettings": true,
+            "includeWindows": true,
+            "windowsOrder": "last"
+        },
+        "savedProfiles": {
+        },
+        "search": {
+            "maxRows": 8,
+            "showEntry": true,
+            "width": 1
+        },
+        "settings": {
+            "overlay": false
+        },
+        "switcher": {
+            "animation": "default",
+            "horizontal": 0.5,
+            "ignoreLast": false,
+            "mode": "default",
+            "popup": "current",
+            "popupScope": "all",
+            "timeout": 900,
+            "vertical": 0.95,
+            "wrap": false
+        },
+        "widgets": {
+            "blur": 1,
+            "design": "nihil",
+            "material": "glass",
+            "opacity": 0.62,
+            "radius": 18,
+            "texture": "shell",
+            "tone": "default"
+        }
+    },
     "notifications": {
         "blockedApps": [
         ],
@@ -4543,7 +5394,7 @@
         },
         "screenList": [
         ],
-        "silent": true,
+        "silent": false,
         "silentApps": [
         ],
         "timeout": 3000,
@@ -4553,7 +5404,7 @@
         "useLegacyCounter": true
     },
     "orbit": {
-        "backdropBlurEnable": true,
+        "backdropBlurEnable": false,
         "backdropBlurMode": "shell",
         "backdropBlurSaturation": 18,
         "backdropBlurStrength": 82,
@@ -4727,7 +5578,7 @@
         },
         "darkenScreen": false,
         "floatingImage": {
-            "imageSource": "~/Imágenes/Wallpapers/wallhaven-d8v78o.jpg"
+            "imageSource": "/home/USERNAME/Imágenes/Wallpapers/wallhaven-d8v78o.jpg"
         },
         "gamePerformance": {
             "backgroundOpacity": -1,
@@ -4744,7 +5595,7 @@
         "activeScreenOnly": true,
         "allAppsGrid": false,
         "allAppsGridMode": "minimal",
-        "backgroundBlurEnable": true,
+        "backgroundBlurEnable": false,
         "backgroundBlurRadius": 50,
         "backgroundDim": 40,
         "bottomMargin": 0,
@@ -4785,10 +5636,10 @@
             "bar": "wallpaper",
             "dock": "wallpaper",
             "islands": "wallpaper",
-            "panels": "compositor",
+            "panels": "wallpaper",
             "widgets": "wallpaper"
         },
-        "blurBackend": "wallpaper",
+        "blurBackend": "compositor",
         "compositorBlur": true,
         "jsgcThreshold": 300,
         "lowPower": false,
@@ -4797,7 +5648,7 @@
         "reduceAnimations": false
     },
     "policies": {
-        "ai": 1,
+        "ai": 0,
         "weeb": 0
     },
     "powerProfiles": {
@@ -4948,10 +5799,10 @@
         "dismissedAt": 1794918429594,
         "dismissedCommit": "28365436",
         "enabled": true,
-        "lastNotifiedAt": 1795178668223,
-        "lastNotifiedCommit": "28365436",
-        "lastNotifiedHub": "fastfetch@1.2.0 ii@2.36.2 iris@2.33.87 waffle@2.34.16",
-        "lastNotifiedHubAt": 1795394162891,
+        "lastNotifiedAt": 1796468918915,
+        "lastNotifiedCommit": "496f1a22",
+        "lastNotifiedHub": "fastfetch@1.2.0 ii@2.36.31 iris@2.33.170 nihil@4.9.5 waffle@2.34.46",
+        "lastNotifiedHubAt": 1796557085111,
         "openTerminalOnUpdate": true,
         "remindDays": 3
     },
@@ -4961,17 +5812,35 @@
             "batteryCritical": "",
             "batteryFull": "",
             "batteryLow": "",
+            "boot": "",
+            "close": "",
+            "deviceAdded": "",
+            "deviceRemoved": "",
+            "error": "",
+            "lock": "",
+            "login": "",
+            "navigate": "",
             "notification": "",
             "notificationCritical": "",
+            "open": "",
             "pomodoroDone": "",
             "powerPlug": "",
             "powerUnplug": "",
-            "timerDone": ""
+            "screenshot": "",
+            "select": "",
+            "timerDone": "",
+            "toggleOff": "",
+            "toggleOn": "",
+            "volume": ""
         },
         "notifications": true,
+        "pack": "auto",
         "pomodoro": true,
-        "theme": "freedesktop",
+        "session": true,
+        "steps": 1,
         "timer": true,
+        "ui": false,
+        "uiVolume": 0.6,
         "volume": 0.5
     },
     "time": {
@@ -5115,6 +5984,11 @@
             "useMainWallpaper": true,
             "wallpaperPath": "",
             "widgets": {
+                "calendar": {
+                    "enable": false,
+                    "x": 36,
+                    "y": 220
+                },
                 "clock": {
                     "colorMode": "adaptive",
                     "dateScale": 100,
@@ -5135,6 +6009,11 @@
                     "timeScale": 100,
                     "x": 100,
                     "y": 100
+                },
+                "weather": {
+                    "enable": false,
+                    "x": 36,
+                    "y": 352
                 }
             }
         },
@@ -5147,6 +6026,7 @@
                 "hoverDelay": 500,
                 "hoverPeek": false
             },
+            "floating": true,
             "iconSize": 26,
             "leftAlignApps": false,
             "monochromeIcons": false,
@@ -5192,6 +6072,7 @@
             },
             "widgets": {
                 "hintText": true,
+                "lyrics": false,
                 "media": true,
                 "powerButtons": true,
                 "weather": true
@@ -5225,10 +6106,13 @@
             ]
         },
         "theming": {
+            "accent": "wallpaper",
+            "customAccent": "#0078D4",
             "font": {
                 "family": "Noto Sans",
                 "scale": 1
             },
+            "material": "mica",
             "styleFromMaterial": true,
             "useMaterialColors": true
         },
@@ -5237,6 +6121,7 @@
             "switchHandlePositionFix": true
         },
         "widgetsPanel": {
+            "compact": false,
             "quickActions": [
                 "files",
                 "terminal",
@@ -5269,7 +6154,9 @@
         "limit": 24
     },
     "wallpaperSelector": {
-        "coverflowView": "skew",
+        "coverflowView": "gallery",
+        "pinnedFolders": [
+        ],
         "selectionTarget": "main",
         "style": "coverflow",
         "targetMonitor": "",
@@ -5337,7 +6224,7 @@
         "autoConnect": false,
         "browser": "firefox",
         "connected": true,
-        "cookiesPath": "~/.config/inir/yt-cookies.txt",
+        "cookiesPath": "/home/USERNAME/.config/inir/yt-cookies.txt",
         "enable": true,
         "hideSyncBanner": false,
         "normalizeVolume": true,
@@ -5348,6 +6235,6 @@
         "upNextNotifications": true,
         "useManualCookies": true,
         "verbose": true,
-        "volume": 100
+        "volume": 90
     }
 }

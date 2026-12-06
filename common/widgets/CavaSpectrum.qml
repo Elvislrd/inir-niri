@@ -416,7 +416,10 @@ Canvas {
             const rawValue = levels[i] || 0
             const value = rawValue * edgeFactor
             const center = (top + bottom) / 2
-            ctx.globalAlpha = 0.5 + rawValue * 0.5
+            // Full strength: the bars are read as "the theme colour", and a
+            // half-transparent bar over a dark wallpaper looked like a different
+            // (darker) colour than the letters that wear the same token.
+            ctx.globalAlpha = 1
 
             if (root.barsOrigin === "top") {
                 const available = Math.max(0, peaks[1] - top)

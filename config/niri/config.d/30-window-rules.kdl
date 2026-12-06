@@ -20,7 +20,7 @@ window-rule {
 // Gaming surfaces: avoid client clipping so fullscreen games remain eligible
 // for direct scanout. Keep the global rounded/clipped behavior for normal apps.
 window-rule {
-    match app-id=r#"^(gamescope|steam_app_[0-9]+|dota2|lutris|net\.lutris\..*|heroic|com\.heroicgameslauncher\.hgl|org\.prismlauncher\.PrismLauncher|minecraft|wine|wine64)$"#
+    match app-id=r#"^(gamescope|steam_proton|steam_app_[0-9]+|dota2|lutris|net\.lutris\..*|heroic|com\.heroicgameslauncher\.hgl|org\.prismlauncher\.PrismLauncher|minecraft|wine|wine64)$"#
 
     geometry-corner-radius 0
     clip-to-geometry false
@@ -30,6 +30,16 @@ window-rule {
 window-rule {
     match is-active=false
     opacity 0.9
+}
+
+// Juegos de Proton: pantalla completa real y opacidad 1.0, para no perder
+// direct scanout si el juego pierde el foco (notificación, alt-tab, etc.).
+window-rule {
+    match app-id=r#"^steam_proton$"#
+
+    open-floating false
+    open-fullscreen true
+    opacity 1.0
 }
 
 // Riff: desenfoca el wallpaper detrás de la ventana transparente

@@ -78,3 +78,14 @@ window-rule {
         saturation 1.1   // un poco más de color
     }
 }
+
+// Overview / orbit: SIN blur detrás (el wallpaper se ve nítido).
+layer-rule {
+    match namespace="^quickshell:(overview|orbit)$"
+    background-effect {
+        blur false
+        xray false
+        noise 0.0
+        saturation 1.0
+    }
+}
