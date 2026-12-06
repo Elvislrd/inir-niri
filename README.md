@@ -113,6 +113,7 @@ Includes the Iris faces (`IrisLyricsFace`, `IrisNowPlayingFace`) and the cava co
 | ![music](docs/screenshots/popup-musica-elvis.png) | `popups/mediaControls/components/MediaDashboardPlayer.qml` | Full player: cover, system info, queue |
 | ![calendar](docs/screenshots/calendario-clima.png) | `popups/bar/ClockWidgetTooltip.qml` | Calendar + big weather with moon phase |
 | ![resources](docs/screenshots/recursos-cpu-gpu.png) | `popups/bar/ResourcesPopup.qml` | CPU, GPU, RAM, disk and battery gauges |
+| ![editor](docs/screenshots/editor-escritorio.png) | `config/inir/widgets/` | Desktop editor: drag widgets, appearance and presets |
 
 ### Config
 | Folder | What it is |

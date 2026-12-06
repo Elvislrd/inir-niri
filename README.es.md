@@ -114,6 +114,7 @@ Incluye las caras Iris (`IrisLyricsFace`, `IrisNowPlayingFace`) y los componente
 | ![música](docs/screenshots/popup-musica-elvis.png) | `popups/mediaControls/components/MediaDashboardPlayer.qml` | Reproductor completo: carátula, info del sistema, cola |
 | ![calendario](docs/screenshots/calendario-clima.png) | `popups/bar/ClockWidgetTooltip.qml` | Calendario + clima grande con fase lunar |
 | ![recursos](docs/screenshots/recursos-cpu-gpu.png) | `popups/bar/ResourcesPopup.qml` | CPU, GPU, RAM, disco y batería con medidores |
+| ![editor](docs/screenshots/editor-escritorio.png) | `config/inir/widgets/` | Editor de escritorio: arrastra widgets, apariencia y presets |
 
 ### Configuración
 | Carpeta | Qué es |

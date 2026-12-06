@@ -112,6 +112,7 @@ inir logs        # показывает, почему не запустился 
 | ![музыка](docs/screenshots/popup-musica-elvis.png) | `popups/mediaControls/components/MediaDashboardPlayer.qml` | Полный плеер: обложка, системная информация, очередь |
 | ![календарь](docs/screenshots/calendario-clima.png) | `popups/bar/ClockWidgetTooltip.qml` | Календарь + большая погода с фазой луны |
 | ![ресурсы](docs/screenshots/recursos-cpu-gpu.png) | `popups/bar/ResourcesPopup.qml` | CPU, GPU, RAM, диск и батарея со шкалами |
+| ![редактор](docs/screenshots/editor-escritorio.png) | `config/inir/widgets/` | Редактор рабочего стола: виджеты, оформление и пресеты |
 
 ### Конфиг
 | Папка | Что это |
